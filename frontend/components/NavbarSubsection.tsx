@@ -39,11 +39,16 @@ export const NavbarSubsection = (): JSX.Element => {
                 {item.label}
               </Link>
             ))}
-                <Link href = "/contact">
-                    <Button className="bg-black text-white rounded-lg shadow-button-shadow">
-                    Book Now
-                    </Button>
-                </Link>
+            <Link href = "/contact">
+                <Button className="bg-black text-white rounded-lg shadow-button-shadow">
+                  Book Now
+                </Button>
+            </Link>
+            <Link href={"/login"}>
+                <Button className="bg-black text-white rounded-lg shadow-button-shadow">
+                  Portal Login
+                </Button>
+            </Link>
           </nav>
         </div>
       </header>

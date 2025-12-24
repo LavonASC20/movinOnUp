@@ -1,7 +1,7 @@
 "use client";
 
 import { JSX } from "react";
-import { Button, buttonVariants } from "@/components/button";
+import { Button } from "@/components/button";
 import { Card, CardContent } from "@/components/card";
 import { NavbarSubsection } from "@/components/NavbarSubsection";
 import Image from "next/image"

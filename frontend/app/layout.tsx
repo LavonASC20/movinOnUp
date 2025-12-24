@@ -1,5 +1,4 @@
 import "./globals.css";
-import { NavbarSubsection } from "@/components/NavbarSubsection";
 import { Lexend } from "next/font/google"
 
 const lexend = Lexend({
@@ -16,7 +15,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body className={lexend.className}>
-        <NavbarSubsection />
         {children}
       </body>
     </html>
